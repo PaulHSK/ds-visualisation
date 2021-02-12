@@ -4,26 +4,46 @@ In this repository we will have a look at visualisations with Python.
 
 ## Data
 
-The dataset used for this exercise comes from the 2020 Kaggle survey. We will only use a [subset](kaggle_survey_dataset_small.csv) of the data but if you want to have a look at the whole dataset or need more information about the survey you will find the respective files in the [original_data](original_data) folder.
+The dataset used for this exercise comes from the 2020 Kaggle survey. We will only use a [subset](kaggle_survey_dataset_small.csv) of the data. If you need further information about the survey or the data you will find two PDF files in this repo that may help you.
 
 ## Task
 
 Your task for today is to create specific plots which meet the requirements of your stakeholder. You will find a extensive description of the task in the [Visualisation_Exercise](Visualisation_Exercise.ipynb) notebook. 
 
 
-## Environment
+## Virtual Environment
 
+For this notebook you can either use the environment you created during the visualisation group work or create a new one.
 This repo contains a [requirements.txt](requirements.txt) file with a list of all the packages and dependencies you will need. In order to install the environment you can use the following commands: 
 
 ```Bash
 python -m venv .venv
 source .venv/bin/activate
-pip install --upgrade pip 
+pip install --upgrade pip    # might be necessary only for some of you
 pip install -r requirements.txt
 ``` 
+
+Before you can start with plotly in Jupyter Lab you have to install node.js:
+
+```Bash
+brew update
+brew install node
+```
+
+and the following extensions in your prior created environment:
+
+```Bash
+pip install jupyterlab "ipywidgets>=7.5"
+jupyter labextension install jupyterlab-plotly@4.14.3
+jupyter labextension install @jupyter-widgets/jupyterlab-manager plotlywidget@4.14.3
+```
+
 
 ## Learning Objective 
 
 At the end of this exercise you should:
 * be more familiar with the basic usage of different plotting libraries
 * be able to create plots which convey certain information
+
+
+
