@@ -10,6 +10,11 @@ The dataset used for this exercise comes from the 2020 Kaggle survey. We will on
 
 Your task for today is to create specific plots which meet the requirements of your stakeholder. You will find a extensive description of the task in the [Visualisation_Exercise](Visualisation_Exercise.ipynb) notebook. 
 
+Create the visualizations with 3 libraries, at least one plot with each:
+ * matplotlib
+ * seaborn
+ * plotly
+
 
 ## Virtual Environment
 
