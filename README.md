@@ -22,6 +22,7 @@ For this notebook you can either use the environment you created during the visu
 This repo contains a [requirements.txt](requirements.txt) file with a list of all the packages and dependencies you will need. In order to install the environment you can use the following commands: 
 
 ```Bash
+pyenv local 3.9.4
 python -m venv .venv
 source .venv/bin/activate
 pip install --upgrade pip    # might be necessary only for some of you
