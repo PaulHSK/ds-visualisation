@@ -4,9 +4,10 @@ In this repository we will have a look at visualisations with Python.
 
 ## Data
 
-The dataset used for this exercise comes from the 2020 Kaggle survey. We will only use a [subset](kaggle_survey_dataset_small.csv) of the data. If you need further information about the survey or the data you will find two PDF files in this repo that may help you.
+The dataset used for this exercise comes from the 2020 Kaggle survey. We will only use a subset of the data. If you need further information about the survey or the data you will find two PDF files in this repo that may help you.
 
 We created a SQL Database that contains the data. In the [first notebook (Fetching_the_data)](1_Fetching_the_data.ipynb) you will see how to fetch the data and save it in a csv file. 
+
 
 ## Task
 
