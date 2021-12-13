@@ -39,14 +39,6 @@ brew update
 brew install node
 ```
 
-and the following extensions in your prior created environment:
-
-```Bash
-pip install jupyterlab "ipywidgets>=7.5"
-jupyter labextension install jupyterlab-plotly@4.14.3
-jupyter labextension install @jupyter-widgets/jupyterlab-manager plotlywidget@4.14.3
-```
-
 
 ## Learning Objective 
 
