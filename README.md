@@ -28,7 +28,7 @@ This repo contains a [requirements.txt](requirements.txt) file with a list of al
 pyenv local 3.9.4
 python -m venv .venv
 source .venv/bin/activate
-pip install --upgrade pip    # might be necessary only for some of you
+pip install --upgrade pip
 pip install -r requirements.txt
 ``` 
 
