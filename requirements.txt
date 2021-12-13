@@ -3,7 +3,7 @@ jupyterlab==3.0.7
 ipywidgets==7.6.5
 matplotlib==3.3.4
 pandas==1.2.2
-jupyter-dash==0.4.0
+jupyterlab-dash==0.1.0a3
 seaborn==0.11.1
 python-dotenv==0.19.0
 psycopg2
