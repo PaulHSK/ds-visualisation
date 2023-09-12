@@ -18,14 +18,16 @@ Create the visualizations with 3 libraries, at least one plot with each:
 - seaborn
 - plotly
 
-## Virtual Environment
+## Virtual Environment 
+
+### MAC OS
 
 This repo contains a [requirements.txt](requirements.txt) file with a list of all the packages and dependencies you will need.
 Before you install the virtual environment, make sure to install postgresql if you haven't done it before.
 
 ```Bash
 brew update
-brew install postgresql
+brew install postgresql@14
 ```
 
 In order to install the environment you can use the following commands:
@@ -43,6 +45,19 @@ Before you can start with plotly in Jupyter Lab you have to install node.js (if 
 ```Bash
 brew update
 brew install node
+```
+
+### WINDOWS
+
+This repo contains a [requirements.txt](requirements.txt) file with a list of all the packages and dependencies you will need. 
+
+In order to install the environment you can execute the following commands line-by-line:
+
+```Bash
+python -m venv .venv
+.venv\Scripts\Activate.ps1
+pip install --upgrade pip
+pip install -r requirements.txt
 ```
 
 ## Learning Objective
