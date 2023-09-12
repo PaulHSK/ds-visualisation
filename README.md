@@ -27,7 +27,7 @@ Before you install the virtual environment, make sure to install postgresql if y
 
 ```Bash
 brew update
-brew install postgresql
+brew install postgresql@14
 ```
 
 In order to install the environment you can use the following commands:
