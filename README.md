@@ -149,9 +149,9 @@ Before you can start with plotly in Jupyter Lab you have to install node.js (if 
  **`Note:`**
     If you encounter an error when trying to run `pip install --upgrade pip`, try using the following command:
 
-    ```Bash
-    python.exe -m pip install --upgrade pip
-    ```
+   ```Bash
+   python.exe -m pip install --upgrade pip
+   ```
 
 At the end of this exercise you should:
 
