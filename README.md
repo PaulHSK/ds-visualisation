@@ -131,6 +131,7 @@ Before you can start with plotly in Jupyter Lab you have to install node.js (if 
    For `PowerShell` CLI :
 
     ```PowerShell
+    pyenv local 3.11.3
     python -m venv .venv
     .venv\Scripts\Activate.ps1
     pip install --upgrade pip
@@ -139,6 +140,7 @@ Before you can start with plotly in Jupyter Lab you have to install node.js (if 
 
     For `Git-Bash` CLI :
     ```
+    pyenv local 3.11.3
     python -m venv .venv
     source .venv/Scripts/activate
     pip install --upgrade pip
