@@ -1,3 +1,4 @@
+[![Shipping files](https://github.com/neuefische/ds-visualisation/actions/workflows/workflow-03.yml/badge.svg?branch=main&event=workflow_dispatch)](https://github.com/neuefische/ds-visualisation/actions/workflows/workflow-03.yml)
 # Visualisations with Python
 
 In this repository we will have a look at visualisations with Python.
