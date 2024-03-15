@@ -138,7 +138,8 @@ jobs:
         shell: bash
         run: |
             
-            node -v
+            brew update
+            brew uninstall node
             brew install node
             node -v          
 
