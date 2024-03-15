@@ -46,7 +46,7 @@ jobs:
           ./.github/workflows/REGX_test_import_libraries.sh
           echo  "<<<<<<< Create import libraries from the Notebook run successfully  >>>>>>"
 
-      - name: Install dependencies and testing import_libraries_test.py 
+      - name: Install dependencies 
         run: |
           python --version
           python -m venv .venv
@@ -56,6 +56,9 @@ jobs:
           pip install -r requirements.txt
           echo "<<<<<<< Install dependencies run successfully >>>>>>"
 
+      - name:  Test the import libraries
+        run: |
+          ./.github/workflows/REGX_test_import_libraries.sh
           echo "<<<<<<< Test the dependencies in the import libraries from the Notebook >>>>>>"
           pip install pytest
           pytest ./.github/workflows/testing/test_import_libraries.py
