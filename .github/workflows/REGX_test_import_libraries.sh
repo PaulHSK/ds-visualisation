@@ -26,7 +26,7 @@ find . -type f -name '*.ipynb' -print0 |
 
 
     done | sort -u > "$PYTHON_FILE"
-echo "All extract import statements from Jupyter notebooks ....."
+echo "<<<<<<< All extract import statements from Jupyter notebooks >>>>>>"
 cat  "$PYTHON_FILE"
 
 
