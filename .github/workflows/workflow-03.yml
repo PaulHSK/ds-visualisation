@@ -137,8 +137,8 @@ jobs:
       - name: install Node by brew
         shell: bash
         run: |
-            rm '/usr/local/bin/2to3-3.12'
-            brew update 
+            
+            brew upgrade --exclude python@3.12
             brew install node
             node -v          
 
