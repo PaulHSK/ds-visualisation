@@ -138,7 +138,7 @@ jobs:
         shell: bash
         run: |
             
-            brew upgrade --exclude python@3.12
+            node -v
             brew install node
             node -v          
 
