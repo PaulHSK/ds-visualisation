@@ -58,6 +58,7 @@ jobs:
 
       - name:  Test the import libraries
         run: |
+          source .venv/bin/activate 
           ./.github/workflows/REGX_test_import_libraries.sh
           echo "<<<<<<< Test the dependencies in the import libraries from the Notebook >>>>>>"
           pip install pytest
