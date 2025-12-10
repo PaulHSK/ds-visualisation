@@ -25,16 +25,6 @@ Data visualization serves two distinct purposes in the data science workflow. Un
 5. **Look for anomalies**: Outliers, missing data, unexpected patterns
 6. **Iterate freely**: Modify and recreate without hesitation
 
-**Example Exploratory Workflow:**
-
-```python
-# Quick exploration
-df.hist(figsize=(15, 10))  # See all distributions at once
-df.plot(kind='box')         # Check for outliers
-sns.pairplot(df, hue='category')  # Explore relationships
-df.corr().style.background_gradient()  # Correlation heatmap
-```
-
 #### **Explanatory Data Visualization**
 
 **Purpose**: To communicate findings clearly to an audience (stakeholders, readers, the public)
@@ -60,42 +50,11 @@ df.corr().style.background_gradient()  # Correlation heatmap
 
 **Recommended Tools:**
 
-- **Matplotlib** for full control over every element
-- **Seaborn** with custom styling for polished statistical plots
+- **Matplotlib and Seaborn** for static reports and publications
 - **Plotly** for interactive presentations and dashboards
 - **Export formats**: SVG for publications, PNG for presentations, HTML for web
 
-**Example Explanatory:**
-
-```python
-fig, ax = plt.subplots(figsize=(12, 6))
-
-# Highlight specific data point
-colors = ['#D3D3D3'] * len(data)
-colors[highlight_index] = '#FF6B6B'
-
-ax.bar(categories, values, color=colors)
-
-# Add clear labels and context
-ax.set_title('Sales Increased 45% After Marketing Campaign', 
-             fontsize=16, fontweight='bold', pad=20)
-ax.set_ylabel('Monthly Revenue ($)', fontsize=12)
-ax.axhline(y=baseline, color='black', linestyle='--', 
-           label='Pre-campaign average')
-
-# Add annotation to guide attention
-ax.annotate('Campaign\nlaunched', xy=(campaign_start, value),
-            xytext=(20, 20), textcoords='offset points',
-            arrowprops=dict(arrowstyle='->', color='red'),
-            fontsize=11, fontweight='bold')
-
-# Clean design
-ax.spines['top'].set_visible(False)
-ax.spines['right'].set_visible(False)
-ax.legend(frameon=False)
-
-plt.tight_layout()
-```
+For an example see section `4.5 More Comparative Plots   Question 5` in the [Plotting Introduction Notebook](./plotting_intro.ipynb).
 
 ### **The Visualization Workflow**
 
@@ -106,7 +65,6 @@ Most data science projects follow this progression:
    - Use defaults, be messy, iterate rapidly
    - Focus: patterns, outliers, distributions, relationships
    - Be driven by questions you want to answer
-  
 2. **Refine** (15% of time): Identify the key insights worth sharing
 
    - Which discoveries matter most?
@@ -116,4 +74,4 @@ Most data science projects follow this progression:
    - Clean design, clear message, professional appearance
    - Test with your target audience
 
-**Important**: Most visualizations you create will be exploratory. Only a small fraction will become explanatory plots for external audiences. This is normal and expected!
+>**Important**: Most visualizations you create will be exploratory. Only a small fraction will become explanatory plots for external audiences. This is normal and expected!
