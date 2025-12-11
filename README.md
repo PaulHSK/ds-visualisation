@@ -1,17 +1,16 @@
-[![Shipping files](https://github.com/neuefische/ds-visualisation/actions/workflows/workflow-03.yml/badge.svg?branch=main&event=workflow_dispatch)](https://github.com/neuefische/ds-visualisation/actions/workflows/workflow-03.yml)
-# Visualisations with Python
+# Visualizations with Python
 
-In this repository we will have a look at visualisations with Python.
+In this repository we will have a look at visualizations with Python.
 
 ## Data
 
 The dataset used for this exercise comes from the 2020 Kaggle survey. We will only use a subset of the data. If you need further information about the survey or the data you will find two PDF files in this repo that may help you.
 
-We created a SQL Database that contains the data. In the [first notebook (Fetching_the_data)](1_Fetching_the_data.ipynb) you will see how to fetch the data and save it in a csv file.
+We created a SQL Database that contains the data. In the [Fetching_the_data](3_Fetching_the_data.ipynb) notebook you will see how to fetch the data and save it in a csv file.
 
 ## Task
 
-Your task for today is to create specific plots which meet the requirements of your stakeholder. You will find a extensive description of the task in the [Visualisation_Exercise](2_Visualisation_Exercise.ipynb) notebook.
+Your task for today is to create specific plots which meet the requirements of your stakeholder. You will find an extensive description of the task in the [Visualization_exercise](4_Visualization_exercise.ipynb) notebook.
 
 Create the visualizations with 3 libraries, at least one plot with each:
 
@@ -20,7 +19,7 @@ Create the visualizations with 3 libraries, at least one plot with each:
 - plotly
 
 ## Set up your Environment
-This repo contains a requirements.txt file with a list of all the packages and dependencies you will need. Before you install the virtual environment. Before you can start with plotly in Jupyter Lab you have to install node.js (if you haven't done it before).
+This repo contains a requirements.txt file with a list of all the packages and dependencies you will need. Before you can start with Plotly in JupyterLab you have to install node.js (if you haven't done it before).
 - Check **Node version**  by run the following commands:
     ```sh
     node -v

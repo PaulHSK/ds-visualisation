@@ -4,7 +4,7 @@
 
 Data visualization serves two distinct purposes in the data science workflow. Understanding the difference helps you choose the right approach and tools.
 
-### **Exploratory Data Analysis (EDA) Visualizations**
+### **Exploratory Data Analysis (EDA) Visualization**
 
 **Purpose**: To discover patterns, identify outliers, test hypotheses, and understand your data
 
@@ -25,7 +25,7 @@ Data visualization serves two distinct purposes in the data science workflow. Un
 5. **Look for anomalies**: Outliers, missing data, unexpected patterns
 6. **Iterate freely**: Modify and recreate without hesitation
 
-#### **Explanatory Data Visualization**
+### **Explanatory Data Visualization**
 
 **Purpose**: To communicate findings clearly to an audience (stakeholders, readers, the public)
 
