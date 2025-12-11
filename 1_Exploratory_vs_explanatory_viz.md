@@ -54,7 +54,7 @@ Data visualization serves two distinct purposes in the data science workflow. Un
 - **Plotly** for interactive presentations and dashboards
 - **Export formats**: SVG for publications, PNG for presentations, HTML for web
 
-For an example see section `4.5 More Comparative Plots   Question 5` in the [Plotting Introduction Notebook](./plotting_intro.ipynb).
+For an example see section `4.5 More Comparative Plots   Question 5` in the [Plotting Introduction Notebook](./2_Plotting_intro.ipynb).
 
 ### **The Visualization Workflow**
 
