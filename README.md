@@ -34,17 +34,17 @@ Follow the notebooks in order:
 1. **[1_Exploratory_vs_explanatory_viz.md](1_Exploratory_vs_explanatory_viz.md)**: Best practices for different visualization contexts
 2. **[2_Plotting_intro.ipynb](2_Plotting_intro.ipynb)**: Introduction Matplotlib, Seaborn, and Plotly with hands-on examples using the Palmer Penguins dataset
 3. **[3_Fetching_the_data.ipynb](3_Fetching_the_data.ipynb)**: Learn how to connect to a SQL database, query data, and save it as CSV.
-4. **[4_Vizualisation_exercise.ipynb](4_Vizualization_exercise.ipynb)**: Apply your skills to create stakeholder-ready visualizations
+4. **[4_Visualization_exercise.ipynb](4_Visualization_exercise.ipynb)**: Apply your skills to create stakeholder-ready visualizations
 
 ## Main Task
-Your task for today is to create specific plots which meet the requirements of your stakeholder. You will find an extensive description of the task in the [Vizualization_exercise](4_Vizualization_exercise.ipynb) notebook.
+Your task for today is to create specific plots which meet the requirements of your stakeholder. You will find an extensive description of the task in the [Visualization_exercise](4_Visualization_exercise.ipynb) notebook.
 Create the visualizations with 3 libraries, at least one plot with each:
 
 - matplotlib
 - seaborn
 - plotly
 
-See the [Vizualisation_Exercise notebook](4_Vizualisation_Exercise.ipynb) for detailed requirements.
+See the [Visualization_Exercise notebook](4_Visualization_Exercise.ipynb) for detailed requirements.
 
 ## Set up your Environment
 This repo contains a requirements.txt file with a list of all the packages and dependencies you will need. Before you can start with Plotly in JupyterLab you have to install node.js (if you haven't done it before).
