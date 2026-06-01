@@ -30,6 +30,7 @@ The lessons build on each other in order:
 |---|---|
 | [**Data**](data/) | Datasets used by the notebooks (for example, `penguins_clean.csv`). |
 | [**Assets**](assets/) | Supporting images and exported charts for the lessons. |
+| [**Solutions**](solutions/) | Worked solutions to the exercises in the notebooks. |
 | [**Kaggle Survey 2020 Methodology**](kaggle_survey_2020_methodology.pdf) | Methodology for the 2020 Kaggle survey dataset. |
 | [**Kaggle Survey 2020 Answer Choices**](kaggle_survey_2020_answer_choices.pdf) | Answer choices reference for the Kaggle survey questions. |
 | [**pyproject.toml**](pyproject.toml) | Project configuration and dependencies. |
@@ -81,33 +82,7 @@ The copied SSH URL will look like `git@github.com:<your-username>/<repo-name>.gi
 
 ---
 
-### 4. Install Node.js
-
-Plotly needs Node.js to render its interactive charts. Check whether you already have it:
-
-```bash
-node -v
-```
-
-If that prints a version, skip to the next step. Otherwise install it for your operating system.
-
-**macOS** (with Homebrew):
-
-```bash
-brew update
-brew install node
-```
-
-**Windows** (with Chocolatey):
-
-```powershell
-choco upgrade chocolatey
-choco install nodejs
-```
-
----
-
-### 5. Move into the Project Folder and Install Dependencies
+### 4. Move into the Project Folder and Install Dependencies
 
 This installs all dependencies and creates a virtual environment in `.venv/`.
 
@@ -115,6 +90,21 @@ This installs all dependencies and creates a virtual environment in `.venv/`.
 cd <repo-name>
 uv sync
 ```
+
+---
+
+### 5. Set up your database credentials
+
+The [**Fetching the Data**](3_Fetching_the_data.ipynb) notebook connects to a PostgreSQL database. Copy the example file, then fill in the values your coaches give you:
+
+```bash
+cp .env.example .env
+```
+
+Open `.env` and replace the placeholders (`USER_DB`, `PASSWORD`, and the host) with your own credentials.
+
+> [!CAUTION]
+> Never commit `.env`: it holds secrets and is already git-ignored. Only `.env.example`, with placeholders, belongs in the repository.
 
 ---
 
@@ -130,9 +120,6 @@ code .
 ```
 
 Then open a notebook and select the Python environment created by `uv sync` as the kernel.
-
-> [!TIP]
-> Notebook 3 connects to a PostgreSQL database. Add your database credentials to a `.env` file in the project root before running it. Your course materials provide the connection details.
 
 ## References & Further Reading
 
