@@ -101,12 +101,12 @@ Most data science projects follow this progression:
 
 2. **Refine** (15% of time): Identify the key insights worth sharing
    - Which discoveries matter most?
-   
+
    - What story do they tell?
 
 3. **Polish** (5% of time): Create explanatory visualizations
    - Clean design, clear message, professional appearance
-   
+
    - Test with your target audience
 
 >**Important**: Most visualizations you create will be exploratory. Only a small fraction will become explanatory plots for external audiences. This is normal and expected!

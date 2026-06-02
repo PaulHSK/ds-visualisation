@@ -1,111 +1,131 @@
 # Data Visualizations with Python
 
-In this repository we will have a look at visualizations with Python.
+A hands-on module on data visualization in Python. You will work through Matplotlib, Seaborn, and Plotly, learn when to reach for exploratory versus explanatory charts, pull data from a SQL database, and build a stakeholder-ready set of plots from the 2020 Kaggle Data Science Survey. The Palmer Penguins dataset is used for the early lessons.
 
-## Learning Goals
+## Learning Objectives
 
-By the end of this module, you will be able to:
-  
-- Create visualizations using Matplotlib, Seaborn, and Plotly 
+By the end of this repository, you should be able to:
 
-- Understand when to use exploratory vs. explanatory visualizations
+- Create visualizations with Matplotlib, Seaborn, and Plotly.
+- Explain when to use exploratory versus explanatory visualizations.
+- Fetch data from a SQL database and prepare it for plotting.
+- Choose the right chart type for a given data type and question.
+- Polish a chart into a clear, audience-ready explanatory visualization.
 
-- Fetch data from databases and prepare it for visualization
+## Learning Path
 
-- Select the right visualization method for different data types and questions
+The lessons build on each other in order:
 
-##  Datasets
+| File / Folder | Description |
+|---|---|
+| [**1 - Exploratory vs Explanatory**](1_Exploratory_vs_explanatory_viz.md) | Reading on the two purposes of visualization and the explore, refine, polish workflow. |
+| [**2 - Plotting Intro**](2_Plotting_intro.ipynb) | A tour of Matplotlib, Seaborn, and Plotly with diverse chart types and checkpoints, using the Palmer Penguins dataset. |
+| [**3 - Fetching the Data**](3_Fetching_the_data.ipynb) | Connect to a PostgreSQL database with `psycopg2` and `SQLAlchemy`, query it, and export to CSV. |
+| [**4 - Visualization Exercise**](4_Visualization_exercise.ipynb) | The main assignment: a stakeholder-driven challenge on the 2020 Kaggle survey where you build at least one plot each with Matplotlib, Seaborn, and Plotly. |
+| [**5 - Fantastic Charts**](5_Fantastic_charts.ipynb) | A worked gallery from minimal to publication-styled charts across all three libraries, with a quick-reference appendix. |
 
-### Palmer Penguins
+### Additional Folders and Files
 
-You will use this dataset for learning basic visualization techniques.
+| File / Folder | Description |
+|---|---|
+| [**Data**](data/) | Datasets used by the notebooks (for example, `penguins_clean.csv`). |
+| [**Assets**](assets/) | Supporting images and exported charts for the lessons. |
+| [**Solutions**](solutions/) | Worked solutions to the exercises in the notebooks. |
+| [**Kaggle Survey 2020 Methodology**](kaggle_survey_2020_methodology.pdf) | Methodology for the 2020 Kaggle survey dataset. |
+| [**Kaggle Survey 2020 Answer Choices**](kaggle_survey_2020_answer_choices.pdf) | Answer choices reference for the Kaggle survey questions. |
+| [**pyproject.toml**](pyproject.toml) | Project configuration and dependencies. |
+| [**uv.lock**](uv.lock) | Dependency lock file. |
 
-- **Location**: `data/penguins_clean.csv`
+## Setup
 
-### Kaggle Survey 2020
+> [!NOTE]
+> Throughout these steps, text in angle brackets like `<repo-name>` is a **placeholder**. Replace it, including the `< >` brackets, with your own value. For example, `cd <repo-name>` becomes `cd ds-visualisation`.
 
-The primary dataset comes from the 2020 Kaggle survey, containing insights about data science professionals worldwide. We use a subset of this data to create meaningful visualizations.
+### 1. Create the Repository from the Template
 
-- **Source**: SQL Database (connection details in notebook 1)
+Click **Use this template** on GitHub.
 
-- **Documentation**: See PDF files in the repository for survey [methodology](kaggle_survey_2020_methodology.pdf) and [answer choices](kaggle_survey_2020_answer_choices.pdf)
+When creating the repository:
 
-## Getting Started
+- Set yourself as the **Owner**
+- Choose a repository name
+- Disable **Include all branches**
+- Click **Create repository**
 
-Follow the notebooks in order:
+> [!IMPORTANT]
+> If you are working in pairs or groups, only **one person** should complete this step.
 
-1. **[1_Exploratory_vs_explanatory_viz.md](1_Exploratory_vs_explanatory_viz.md)**: Interactive notebook covering the theory and practice of exploratory vs explanatory visualization, with live chart transformations and an EDA → polish workflow
+---
 
-2. **[2_Plotting_intro.ipynb](2_Plotting_intro.ipynb)**: Comprehensive introduction to Matplotlib, Seaborn, and Plotly — including library comparison, pros/cons, diverse chart types, and three checkpoints
+### 2. Add Collaborators (Pairs/Groups Only)
 
-3. **[3_Fetching_the_data.ipynb](3_Fetching_the_data.ipynb)**: Connect to a PostgreSQL database with `psycopg2` and `SQLAlchemy`, query data, 
-and export to CSV
+If working with teammates:
 
-4. **[4_Visualization_exercise.ipynb](4_Visualization_exercise.ipynb)**: Apply your skills to the Kaggle 2020 Data Science Survey — stakeholder-driven challenges with checkpoints
+1. Open the repository on GitHub
+2. Go to **Settings → Collaborators**
+3. Add your teammates as collaborators
+4. Share the repository link with your team
 
-## Main Task
-Your task for today is to create specific plots which meet the requirements of your stakeholder. You will find an extensive description of the task in the [Visualization_exercise](4_Visualization_exercise.ipynb) notebook.
-Create the visualizations with 3 libraries, at least one plot with each:
+Teammates should accept the invitation before continuing.
 
-- matplotlib
-- seaborn
-- plotly
+---
 
-See the [Visualization_Exercise notebook](4_Visualization_Exercise.ipynb) for detailed requirements.
+### 3. Clone the Repository
 
-## Set up your Environment
-This repo contains a requirements.txt file with a list of all the packages and dependencies you will need. Before you can start with Plotly in JupyterLab you have to install node.js (if you haven't done it before).
+Copy the SSH URL from the **Code** button on GitHub, then run:
 
-- Check **Node version**  by run the following commands:
-  ```sh
-  node -v
-  ```
-  If you haven't installed it yet, begin at `step_1`. Otherwise, proceed to `step_2`.
+```bash
+git clone <copied-ssh-url>
+```
 
-### **`macOS`** type the following commands :
+The copied SSH URL will look like `git@github.com:<your-username>/<repo-name>.git`.
 
-- `Step_1:` Update Homebrew and install Node by following commands:
+---
 
-  ```sh
-  brew update
-  brew install node
-  ```
-- `Step_2:` Install the virtual environment and the required packages by following commands:
+### 4. Move into the Project Folder and Install Dependencies
 
-  ```BASH
-  pyenv local 3.11.3
-  python -m venv .venv
-  source .venv/bin/activate
-  pip install --upgrade pip
-  pip install -r requirements.txt
-  ```
+This installs all dependencies and creates a virtual environment in `.venv/`.
 
-### **`WindowsOS`** type the following commands :
+```bash
+cd <repo-name>
+uv sync
+```
 
-- `Step_1:` Update Chocolatey and install Node by following commands:
+---
 
-  ```sh
-  choco upgrade chocolatey
-  choco install nodejs
-  ```
-- `Step_2:` Install the virtual environment and the required packages by following commands.
+### 5. Set up your database credentials
 
-  For `PowerShell` CLI :
+The [**Fetching the Data**](3_Fetching_the_data.ipynb) notebook connects to a PostgreSQL database. Copy the example file, then fill in the values your coaches give you:
 
-  ```PowerShell
-  pyenv local 3.11.3
-  python -m venv .venv
-  .venv\Scripts\Activate.ps1
-  python -m pip install --upgrade pip
-  pip install -r requirements.txt
-  ```
+```bash
+cp .env.example .env
+```
 
-  For `Git-Bash` CLI :
+Open `.env` and replace the placeholders (`USER_DB`, `PASSWORD`, and the host) with your own credentials.
 
-  ```
-  pyenv local 3.11.3
-  python -m venv .venv
-  source .venv/Scripts/activate
-  python -m pip install --upgrade pip
-  pip install -r requirements.txt
-  ```
+> [!CAUTION]
+> Never commit `.env`: it holds secrets and is already git-ignored. Only `.env.example`, with placeholders, belongs in the repository.
+
+---
+
+### 6. Open the Notebooks
+
+> [!NOTE]
+> Open VS Code from the project root so it automatically detects the environment created by `uv sync`.
+
+Launch VS Code in the project root:
+
+```bash
+code .
+```
+
+Then open a notebook and select the Python environment created by `uv sync` as the kernel.
+
+## References & Further Reading
+
+- [**Python Plotting With Matplotlib (Real Python)**](https://realpython.com/python-matplotlib-guide/): A thorough walkthrough of Matplotlib's figure and axes model.
+- [**Seaborn user guide and tutorial**](https://seaborn.pydata.org/tutorial.html): The official Seaborn tutorial covering statistical plots and styling.
+- [**Plotly Python Graphing Library**](https://plotly.com/python/): Official documentation for Plotly's interactive charts.
+- [**Jupyter Notebooks in VS Code**](https://code.visualstudio.com/docs/datascience/jupyter-notebooks): How to run and debug notebooks inside VS Code.
+- [**From Data to Viz**](https://www.data-to-viz.com/): A decision tree for picking the right chart type, with common caveats to avoid.
+- [**The Python Graph Gallery**](https://python-graph-gallery.com/): Hundreds of reproducible chart examples in Matplotlib, Seaborn, and Plotly.
