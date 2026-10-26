@@ -1,7 +1,7 @@
 [project]
 name = "ds-visualisation"
 version = "0.1.0"
-requires-python = ">=3.13"
+requires-python = ">=3.13.17"
 dependencies = [
     "plotly>=6.7.0",
     "psycopg2-binary>=2.9.12",
@@ -15,3 +15,8 @@ dev = [
     "ipykernel>=7.2.0",
     "nbformat>=5.10.4",
 ]
+
+[tool.uv]
+required-version = ">=0.13.5"
+# Apply certificate fixes without adding unused runtime packages.
+constraint-dependencies = ["certifi>=2026.10.19", "pip>=26.2.2"]
